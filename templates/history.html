@@ -1,0 +1,13 @@
+<h1>Historii</h1>
+
+{% for essey in essays%}
+
+    <div>
+        <h3>{{ essay.topic }}</h3>
+
+        <p>{{ essay.style }}</p>
+
+        <p>{{ essay.text }}</p>
+</div>
+
+{% endfor %}
